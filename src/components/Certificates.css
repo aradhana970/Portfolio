@@ -1,0 +1,41 @@
+.certificates {
+  padding: 100px 80px;
+  background: #0f172a;
+}
+
+.certificate-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.certificate-card {
+  background:rgba(30,41,59,.55);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.08);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.certificate-card:hover {
+  transform: translateY(-10px);
+  box-shadow:0 20px 50px rgba(59,130,246,.35);
+}
+
+.certificate-icon {
+  font-size: 50px;
+  color: #3b82f6;
+  margin-bottom: 20px;
+}
+
+.certificate-card h3 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.certificate-card p {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
